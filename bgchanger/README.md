@@ -1,16 +1,70 @@
-# React + Vite
+# 🎨 Background Changer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and interactive Background Changer application built using **React.js** and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+This project allows users to change the background color dynamically with a simple click. It is one of my beginner React projects created while learning React.js.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Technologies Used
 
-## React Compiler
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- HTML5
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Change background colors dynamically.
+- Interactive user interface.
+- Fast and responsive design.
+- Simple and clean layout.
+- Styled using Tailwind CSS.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📸 Project Preview
+
+Add your project screenshot here.
+
+## 📚 What I Learned
+
+- React Functional Components
+- useState Hook
+- Event Handling
+- State Management
+- Tailwind CSS Styling
+- Dynamic UI Updates
+
+## ⚙️ Installation and Setup
+
+Clone this repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd bgchanger
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+## 👨‍💻 Developer
+
+Created by **Jayant Nath Sharma**
+
+GitHub: https://github.com/JayantDev1
+
+---
+
+⭐ This project is part of my React.js learning journey. More projects coming soon!
