@@ -1,16 +1,85 @@
-# React + Vite
+# 🔐 Password Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple and responsive Password Generator built using **React.js**. This project helps users generate random and secure passwords with customizable options.
 
-Currently, two official plugins are available:
+## 🚀 About The Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I recently started learning React.js, and this Password Generator is one of my first React projects.
 
-## React Compiler
+I built this project to understand React concepts and improve my frontend development skills through practical implementation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Generate random passwords.
+- Customize password length.
+- Include uppercase letters.
+- Include lowercase letters.
+- Include numbers.
+- Include special characters.
+- Copy generated passwords to clipboard.
+- Simple and user-friendly interface.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- VS Code
+
+## 📸 Project Preview
+
+<!-- Add your project screenshot here -->
+
+![Password Generator Preview](./screenshot.png)
+
+## ⚙️ Installation & Setup
+
+1. Clone this repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_LINK
+```
+
+2. Open the project folder:
+
+```bash
+cd password-generator
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL shown in your terminal.
+
+## 🎯 What I Learned
+
+- Understanding React components.
+- Using the useState Hook.
+- Handling events in React.
+- Working with JavaScript functions.
+- Managing user input.
+- Improving UI design with CSS.
+
+## 👨‍💻 Developer
+
+**Jayant Nath Sharma**
+
+- GitHub: https://github.com/JayantDev1
+- LinkedIn: https://linkedin.com/in/jayant-nath-sharma-a64536395/
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
+
+**Learning React, Building Projects, Growing Every Day! 🚀**
